@@ -2,7 +2,7 @@
 	<PropertyGroup>
 		<RootNamespace>Analogy.LogViewer.XMLFileProvider.UnitTests</RootNamespace>
 		<AssemblyName>Analogy.LogViewer.XMLParser.UnitTests</AssemblyName>
-		<TargetFrameworks>net48;net9.0-windows</TargetFrameworks>
+		<TargetFramework>net11.0-windows</TargetFramework>
 		<IsCodedUITest>False</IsCodedUITest>
 		<TestProjectType>UnitTest</TestProjectType>
 		<AssemblyTitle>Analogy.LogViewer.XMLFileProvider.UnitTests</AssemblyTitle>
